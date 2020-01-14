@@ -1,17 +1,17 @@
 # Retrospektywa sprintu
 
-##Dobre praktyki:
+## Dobre praktyki:
 - Równy podział pracy
 - Pomoc członków zespołu przy sytuacjach kryzysowych
 
-Złe praktyki:
+## Złe praktyki:
 - Nie systematyczna praca
 - Brak regularnych spotkań
 
-Co poprawić ?
+## Co poprawić ?
 - Regularnie omawiać kod
 - Ustalić harmonogram wykonywania zadań
 
-Co kontynuować ?
+## Co kontynuować ?
 - Pomaganie sobie nawzajem
 - Dzielenie pracy w równy sposób
