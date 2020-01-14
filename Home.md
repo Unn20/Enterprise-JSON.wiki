@@ -1,6 +1,6 @@
 # Retrospektywa sprintu
 
-Dobre praktyki:
+##Dobre praktyki:
 - Równy podział pracy
 - Pomoc członków zespołu przy sytuacjach kryzysowych
 
